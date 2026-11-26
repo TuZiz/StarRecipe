@@ -1,0 +1,44 @@
+schema-version: 1
+# 起步机器配方。可在 recipes/ 中新增 .yml，每个文件可定义同类型的多条配方。
+# ID 和分类使用小写字母、数字、下划线或短横线。修改后重启服务器。
+categories:
+  machines: '<#77D9C9>起步机器'
+recipes:
+  timber_generator:
+    category: machines
+    type: shaped
+    # 第一台木材生成器默认解锁；材料来自副本，无需先获得木材。
+    default-unlocked: true
+    # 每格消耗 1 件：铁片×4、铁环×1、铜丝×2、能量石×1、木箱×1。
+    shape:
+      - 'PGP'
+      - 'CEC'
+      - 'PSP'
+    ingredients:
+      P: craftengine:genlite:mechanical_parts # 铁片
+      G: craftengine:genlite:gear # 铁环
+      C: craftengine:genlite:copper_coil # 铜丝
+      E: craftengine:genlite:energy_cell # 能量石
+      S: craftengine:genlite:storage_module # 木箱
+    result:
+      material: craftengine:genlite:timber_generator # 木材生成器，放置后为 1 级
+      amount: 1
+  cobblestone_generator:
+    category: machines
+    type: shaped
+    # 圆石生成器使用现有 CE 原石生成器，默认解锁，无需先取得圆石。
+    default-unlocked: true
+    # 每格消耗 1 件：铁片×4、铁环×1、铜丝×2、能量石×1、铁架×1。
+    shape:
+      - 'PGP'
+      - 'CEC'
+      - 'PFP'
+    ingredients:
+      P: craftengine:genlite:mechanical_parts # 铁片
+      G: craftengine:genlite:gear # 铁环
+      C: craftengine:genlite:copper_coil # 铜丝
+      E: craftengine:genlite:energy_cell # 能量石
+      F: craftengine:genlite:machine_frame # 铁架
+    result:
+      material: craftengine:genlite:cobblestone_generator # 原石生成器，放置后为 1 级
+      amount: 1

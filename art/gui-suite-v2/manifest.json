@@ -1,0 +1,190 @@
+[
+  {
+    "id": "type",
+    "title": "选择配方类型",
+    "texture_size": [
+      176,
+      72
+    ],
+    "mode": "RGBA",
+    "slots": [
+      {
+        "symbol": "L",
+        "slot": 11,
+        "xy": [
+          44,
+          36
+        ]
+      },
+      {
+        "symbol": "R",
+        "slot": 15,
+        "xy": [
+          116,
+          36
+        ]
+      },
+      {
+        "symbol": "B",
+        "slot": 22,
+        "xy": [
+          80,
+          54
+        ]
+      }
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "editor",
+    "title": "新增配方 · 有序",
+    "texture_size": [
+      176,
+      126
+    ],
+    "mode": "RGBA",
+    "slots": [
+      {
+        "symbol": "1",
+        "slot": 10,
+        "xy": [
+          26,
+          36
+        ]
+      },
+      {
+        "symbol": "2",
+        "slot": 11,
+        "xy": [
+          44,
+          36
+        ]
+      },
+      {
+        "symbol": "3",
+        "slot": 12,
+        "xy": [
+          62,
+          36
+        ]
+      },
+      {
+        "symbol": "4",
+        "slot": 19,
+        "xy": [
+          26,
+          54
+        ]
+      },
+      {
+        "symbol": "5",
+        "slot": 20,
+        "xy": [
+          44,
+          54
+        ]
+      },
+      {
+        "symbol": "6",
+        "slot": 21,
+        "xy": [
+          62,
+          54
+        ]
+      },
+      {
+        "symbol": "O",
+        "slot": 23,
+        "xy": [
+          98,
+          54
+        ]
+      },
+      {
+        "symbol": "7",
+        "slot": 28,
+        "xy": [
+          26,
+          72
+        ]
+      },
+      {
+        "symbol": "8",
+        "slot": 29,
+        "xy": [
+          44,
+          72
+        ]
+      },
+      {
+        "symbol": "9",
+        "slot": 30,
+        "xy": [
+          62,
+          72
+        ]
+      },
+      {
+        "symbol": "H",
+        "slot": 40,
+        "xy": [
+          80,
+          90
+        ]
+      },
+      {
+        "symbol": "S",
+        "slot": 49,
+        "xy": [
+          80,
+          108
+        ]
+      },
+      {
+        "symbol": "B",
+        "slot": 53,
+        "xy": [
+          152,
+          108
+        ]
+      }
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "delete",
+    "title": "确认删除配方",
+    "texture_size": [
+      176,
+      72
+    ],
+    "mode": "RGBA",
+    "slots": [
+      {
+        "symbol": "O",
+        "slot": 4,
+        "xy": [
+          80,
+          18
+        ]
+      },
+      {
+        "symbol": "Y",
+        "slot": 11,
+        "xy": [
+          44,
+          36
+        ]
+      },
+      {
+        "symbol": "B",
+        "slot": 15,
+        "xy": [
+          116,
+          36
+        ]
+      }
+    ],
+    "inventory_unchanged": true
+  }
+]

@@ -1,0 +1,9 @@
+# 按产物单独禁用原版配方；修改后正常重启生效。
+schema-version: 1
+# true：禁用产出该物品的全部 minecraft 配方；false：保留。
+# 适用于工作台、烧炼、切石、锻造等注册配方，不影响战利品、交易、已有物品或自定义配方。
+# 物品使用 minecraft 命名空间的小写 ID，可自行添加更多条目。
+# config.yml 的 vanilla-recipes-enabled 为 false 时，仍关闭全部原版配方。
+disabled-results:
+  minecraft:diamond_sword: false
+  minecraft:diamond_chestplate: false

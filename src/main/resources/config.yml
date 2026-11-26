@@ -1,0 +1,5 @@
+# 全局运行设置；修改后正常重启服务器生效。
+schema-version: 1
+# true：开启原版配方；false：关闭全部 minecraft 命名空间的注册配方。
+# 包括工作台、烧炼、切石、锻造等；保留 StarRecipe 和其他命名空间的配方。
+vanilla-recipes-enabled: true

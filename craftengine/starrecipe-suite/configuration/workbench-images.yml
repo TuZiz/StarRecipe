@@ -1,0 +1,16 @@
+schema-version: 1
+# 仅覆盖工作台上半区，新旧版本使用独立字符，完全不覆盖玩家背包。
+images:
+  starrecipe:crafting_upper_v2:
+    height: 72
+    ascent: 13
+    font: 'starrecipe:gui'
+    file: 'starrecipe:gui/crafting-upper-v2.png'
+    char: ''
+
+  starrecipe:crafting_upper_v3:
+    height: 90
+    ascent: 13
+    font: 'starrecipe:gui'
+    file: 'starrecipe:gui/crafting-upper-v3.png'
+    char: ''

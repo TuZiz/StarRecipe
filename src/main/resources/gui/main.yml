@@ -1,0 +1,81 @@
+# ==========================================
+# 配方图鉴主菜单配置
+# ==========================================
+schema-version: 2
+layout-version: 1
+interaction-version: 1
+pixel-layout-version: 1
+management-layout-version: 1
+
+title: '<gradient:#55C5B4:#83DDCD><bold>📖 配方图鉴</bold></gradient>'
+all-categories: '<#83DDCD>✦ 全部配方'
+empty-material: 'PAPER'
+
+# 标准箱子界面布局（底栏采用对称式设计）
+shape:
+  - '#########'
+  - '#rrrrrrr#'
+  - '#rrrrrrr#'
+  - '#rrrrrrr#'
+  - '#rrrrrrr#'
+  - '<--A-X-->'
+
+items:
+  '#':
+    material: 'BLACK_STAINED_GLASS_PANE'
+    name: ' '
+  '-':
+    material: 'GRAY_STAINED_GLASS_PANE'
+    name: ' '
+
+  'r':
+    action: 'recipe'
+    lore:
+      - ''
+      - '<#7C8594>▪ 当前状态: <state>'
+      - ''
+      - '<#83DDCD>▸ 点击 <#D5DACC>查看合成详情与途径'
+
+  '<':
+    action: 'previous'
+    material: 'ARROW'
+    name: '<#88D4FF>« 上一页'
+    lore:
+      - '<#7C8594>翻阅至前一页配方列表'
+
+  '>':
+    action: 'next'
+    material: 'ARROW'
+    name: '<#88D4FF>下一页 »'
+    lore:
+      - '<#7C8594>翻阅至后一页配方列表'
+
+  'A':
+    action: 'admin-add'
+    material: 'LIME_DYE'
+    name: '<#83DDCD>✦ 新增配方 ‹管理›'
+    lore:
+      - '<#7C8594>权限: <#B8C0CC>管理员专属'
+      - ''
+      - '<#A3ACBA>进入配方编辑器创建新合成表'
+      - ''
+      - '<#9AD1B8>▸ 点击选择配方类型'
+
+  'X':
+    action: 'close'
+    material: 'CRAFTING_TABLE'
+    name: '<#83DDCD>返回工作台'
+    lore:
+      - '<#A3ACBA>打开工作台，继续合成'
+
+# 材质包/龙核/IA 皮肤贴图适配（保留原槽位映射以确保贴图对齐）
+skin-id: 'starrecipe:suite_main'
+skin-title: '<shadow:#00000000><#FFFFFF><font:starrecipe:suite_space></font><font:starrecipe:suite_gui></font><font:starrecipe:suite_space></font></shadow><font:minecraft:default><title></font>'
+skin-shape:
+  - '#########'
+  - '#rrrrrrr#'
+  - '#rrrrrrr#'
+  - '#rrrrrrr#'
+  - '#rrrrrrr#'
+  - '<##AX###>'
+workbench-return-version: 1

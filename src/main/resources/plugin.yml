@@ -1,0 +1,19 @@
+name: StarRecipe
+version: 1.6.5
+main: cn.starrecipe.StarRecipe
+api-version: '1.21.11'
+folia-supported: true
+softdepend:
+  - CraftEngine
+commands:
+  starrecipe:
+    aliases:
+      - sr
+    description: '打开配方书或管理配方'
+permissions:
+  starrecipe.use:
+    description: '查看配方、使用图纸及合成已解锁的配方'
+    default: true
+  starrecipe.admin:
+    description: '发放配方图纸、解锁或锁定配方'
+    default: op

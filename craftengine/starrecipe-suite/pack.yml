@@ -1,0 +1,5 @@
+schema-version: 1
+name: 'StarRecipe 木质菜单'
+author: 'StarRecipe'
+version: '1.4.0'
+namespace: 'starrecipe'

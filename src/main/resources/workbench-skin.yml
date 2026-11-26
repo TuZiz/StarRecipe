@@ -1,0 +1,7 @@
+schema-version: 1
+# 第一版先预览。导入本项目 craftengine/starrecipe-workbench 包并构建、分发资源包后再启用。
+# 仅对已接受资源包的玩家生效；当前皮肤要求列表6行、详情5行及默认Shape。
+enabled: false
+# 两个负间距字形分别为-8和-169；图片宽176、advance177，绘图后标题回到原坐标。
+main-title: '<#FFFFFF><font:starrecipe:space></font><font:starrecipe:gui></font><font:starrecipe:space></font><font:minecraft:default><title></font>'
+detail-title: '<#FFFFFF><font:starrecipe:space></font><font:starrecipe:gui></font><font:starrecipe:space></font><font:minecraft:default><title></font>'

@@ -1,0 +1,147 @@
+# ==========================================
+# 新增配方：先选择类型，再打开对应编辑页
+# ==========================================
+schema-version: 1
+title: '<gradient:#55C5B4:#83DDCD><bold>✦ 选择配方类型</bold></gradient>'
+
+shape: [
+  '#########',
+  '##A#B#C##',
+  '##D#E#F##',
+  '##G#H#I##',
+  '#########',
+  '----X----'
+]
+
+items:
+  '#':
+    material: 'BLACK_STAINED_GLASS_PANE'
+    name: ' '
+  '-':
+    material: 'GRAY_STAINED_GLASS_PANE'
+    name: ' '
+
+  'X':
+    action: 'back'
+    material: 'ARROW'
+    name: '<#FF9999>« 返回配方管理'
+    lore: [
+      '<#8899AA>放弃创建并返回上一级菜单'
+    ]
+
+  'A':
+    action: 'select-shaped'
+    material: 'CRAFTING_TABLE'
+    name: '<#83DDCD>✦ 有序合成 <#8899AA>‹工作台›'
+    lore: [
+      '<#8899AA>▪ 类型：<#D5DACC>网格合成',
+      '',
+      '<#A9BADA>材料需按固定位置摆放',
+      '<#A9BADA>常用于工具、武器与精密方块',
+      '',
+      '<#83DDCD>▸ 点击 <#D5DACC>配置材料与产物'
+    ]
+
+  'B':
+    action: 'select-shapeless'
+    material: 'KNOWLEDGE_BOOK'
+    name: '<#83DDCD>✦ 无序合成 <#8899AA>‹工作台›'
+    lore: [
+      '<#8899AA>▪ 类型：<#D5DACC>自由合成',
+      '',
+      '<#A9BADA>仅需凑齐材料，不限摆放位置',
+      '<#A9BADA>常用于染色、解包与简易混合',
+      '',
+      '<#83DDCD>▸ 点击 <#D5DACC>配置材料与产物'
+    ]
+
+  'C':
+    action: 'select-furnace'
+    material: 'FURNACE'
+    name: '<#83DDCD>✦ 熔炉烧炼 <#8899AA>‹通用›'
+    lore: [
+      '<#8899AA>▪ 类型：<#D5DACC>基础热处理',
+      '',
+      '<#A9BADA>设定原料、产物、烧炼耗时与经验',
+      '<#A9BADA>适用于各类常规矿石、食物与建材',
+      '',
+      '<#83DDCD>▸ 点击 <#D5DACC>配置材料与产物'
+    ]
+
+  'D':
+    action: 'select-blasting'
+    material: 'BLAST_FURNACE'
+    name: '<#83DDCD>✦ 高炉冶炼 <#8899AA>‹矿石/金属›'
+    lore: [
+      '<#8899AA>▪ 类型：<#D5DACC>高效冶金',
+      '',
+      '<#A9BADA>专用于矿物与金属装备的高速熔炼',
+      '<#A9BADA>通常耗时更短，效率高于普通熔炉',
+      '',
+      '<#83DDCD>▸ 点击 <#D5DACC>配置材料与产物'
+    ]
+
+  'E':
+    action: 'select-smoking'
+    material: 'SMOKER'
+    name: '<#83DDCD>✦ 烟熏烹饪 <#8899AA>‹食物›'
+    lore: [
+      '<#8899AA>▪ 类型：<#D5DACC>高效料理',
+      '',
+      '<#A9BADA>专用于生肉与食材的快速熟化',
+      '<#A9BADA>打造专属烹饪与特色美食配方',
+      '',
+      '<#83DDCD>▸ 点击 <#D5DACC>配置材料与产物'
+    ]
+
+  'F':
+    action: 'select-campfire'
+    material: 'CAMPFIRE'
+    name: '<#83DDCD>✦ 营火烘烤 <#8899AA>‹免燃料›'
+    lore: [
+      '<#8899AA>▪ 类型：<#D5DACC>露天慢烤',
+      '',
+      '<#A9BADA>无需消耗燃料的慢速烧制配方',
+      '<#A9BADA>适合野外生存加工与轻量级合成',
+      '',
+      '<#83DDCD>▸ 点击 <#D5DACC>配置材料与产物'
+    ]
+
+  'G':
+    action: 'select-stonecutting'
+    material: 'STONECUTTER'
+    name: '<#83DDCD>✦ 切石加工 <#8899AA>‹切石机›'
+    lore: [
+      '<#8899AA>▪ 类型：<#D5DACC>单料精加工',
+      '',
+      '<#A9BADA>消耗单个原料直接置换为指定产物',
+      '<#A9BADA>无需燃料，适合建材雕刻与等量转换',
+      '',
+      '<#83DDCD>▸ 点击 <#D5DACC>配置材料与产物'
+    ]
+
+  'H':
+    action: 'select-smithing_transform'
+    material: 'SMITHING_TABLE'
+    name: '<#83DDCD>✦ 锻造升级 <#8899AA>‹锻造台›'
+    lore: [
+      '<#8899AA>▪ 类型：<#D5DACC>模板进阶',
+      '',
+      '<#A9BADA>组合锻造模板、基础装备与升级材料',
+      '<#A9BADA>可在保留原有附魔的前提下进阶属性',
+      '',
+      '<#83DDCD>▸ 点击 <#D5DACC>配置材料与产物'
+    ]
+
+  'I':
+    action: 'select-smithing_trim'
+    material: 'SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE'
+    name: '<#83DDCD>✦ 锻造纹饰 <#8899AA>‹锻造台›'
+    lore: [
+      '<#8899AA>▪ 类型：<#D5DACC>外观定制',
+      '',
+      '<#A9BADA>将纹饰模板与矿石色彩镶嵌至盔甲',
+      '<#A9BADA>用于自定义专属盔甲纹饰组合',
+      '',
+      '<#83DDCD>▸ 点击 <#D5DACC>配置材料与产物'
+    ]

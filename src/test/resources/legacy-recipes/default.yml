@@ -1,0 +1,30 @@
+schema-version: 1
+categories:
+  utility: '<#77D9C9>实用品'
+  building: '<#F2C780>建筑'
+recipes:
+  lantern_bundle:
+    category: utility
+    type: shaped
+    default-unlocked: false
+    shape:
+      - ' C '
+      - 'L L'
+      - ' C '
+    ingredients:
+      C: minecraft:copper_ingot
+      L: minecraft:lantern
+    result:
+      material: minecraft:lantern
+      amount: 4
+  glow_bricks:
+    category: building
+    type: shapeless
+    default-unlocked: true
+    ingredients:
+      - minecraft:brick
+      - minecraft:brick
+      - minecraft:glowstone_dust
+    result:
+      material: minecraft:glowstone
+      amount: 1

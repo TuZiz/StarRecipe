@@ -1,0 +1,53 @@
+schema-version: 1
+title: '<#D8DCC0>新增配方 · 锻造升级'
+shape:
+  - '#########'
+  - '#########'
+  - '#123##O##'
+  - '#########'
+  - '####H####'
+  - '####S###B'
+items:
+  '#':
+    material: 'BLACK_STAINED_GLASS_PANE'
+    name: ''
+  'S':
+    action: 'save'
+    material: 'LIME_DYE'
+    name: '<#9AD1B8>保存配方'
+    lore:
+      - '<#B8C5B7>保存后默认锁定，使用原有解锁指令或图纸解锁'
+  'B':
+    action: 'back'
+    material: 'ARROW'
+    name: '<#D8BE8A>返回配方管理'
+  'O':
+    action: 'result'
+    lore:
+      - '<#B8C5B7>选择背包样本后点击设置产物'
+      - '<#9CAEA2>右键清空；数量取样本堆叠数量'
+  'H':
+    action: 'help'
+    material: 'BOOK'
+    name: '<#D8BE8A>样本设置'
+    lore:
+      - '<#B8C5B7>点击背包选择样本，再点击材料或产物位'
+      - '<#9CAEA2>原物品不会被消耗；右键清空样本'
+  '1':
+    action: 'ingredient-1'
+    lore:
+      - '<#D8BE8A>模板'
+      - '<#B8C5B7>选择背包样本后点击设置'
+      - '<#9CAEA2>右键清空样本'
+  '2':
+    action: 'ingredient-2'
+    lore:
+      - '<#D8BE8A>基底装备'
+      - '<#B8C5B7>选择背包样本后点击设置'
+      - '<#9CAEA2>右键清空样本'
+  '3':
+    action: 'ingredient-3'
+    lore:
+      - '<#D8BE8A>添加物'
+      - '<#B8C5B7>选择背包样本后点击设置'
+      - '<#9CAEA2>右键清空样本'

@@ -1,0 +1,22 @@
+# 木质像素背景仅覆盖容器上半区，玩家背包保持原版。
+schema-version: 1
+title: '<#FF8F85>确认删除配方'
+shape:
+  - '####O####'
+  - '##Y###B##'
+  - '#########'
+items:
+  '#':
+    material: 'BLACK_STAINED_GLASS_PANE'
+    name: ''
+  'Y':
+    action: 'delete'
+    material: 'RED_DYE'
+    name: '<#FF8F85>确认删除 <recipe>'
+  'O':
+    action: 'result'
+  'B':
+    action: 'back'
+    material: 'ARROW'
+    name: '<#A9BADA>取消'
+typed-layout-version: 1

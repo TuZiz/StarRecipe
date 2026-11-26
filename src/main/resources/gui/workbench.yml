@@ -1,0 +1,65 @@
+# ==========================================
+# 四行工作台；末行留白，沿用已确认的简洁木质像素稿。玩家背包不覆盖。
+# CE贴图仅覆盖176×90上半区；玩家接受资源包且服务端加载该图片后自动使用。
+# ==========================================
+schema-version: 1
+title: '<#E3D5B6>工作台'
+skin-title: '<shadow:#00000000><#FFFFFF><font:starrecipe:crafting_space></font><font:starrecipe:gui></font><font:starrecipe:crafting_space></font></shadow><font:minecraft:default><#E3D5B6>工作台</font>'
+
+shape:
+  - '##123####'
+  - 'B#456##O#'
+  - '##789####'
+  - '#########'
+
+items:
+  '#':
+    action: 'decoration'
+    material: 'BLACK_STAINED_GLASS_PANE'
+    name: ''
+
+  'B':
+    action: 'book'
+    material: 'KNOWLEDGE_BOOK'
+    name: '<#BBD9AE>📖 配方图鉴'
+    lore:
+      - '<#8F9E91>▪ 功能：<#C4CABD>查阅全部合成途径与解锁进度'
+      - ''
+      - '<#A5AA9F>切换界面时，网格内放入的材料'
+      - '<#A5AA9F>将自动安全返还至你的背包'
+      - ''
+      - '<#8FCAB3>▸ 点击打开 <#C4CABD>配方图鉴'
+
+  'O':
+    action: 'result'
+    lore:
+      - ''
+      - '<#8F9E91>▪ 合成操作：'
+      - '<#D8B67B>  ▸ 左键 / 右键 <#D5DACC>单次合成产物'
+      - '<#8FCAB3>  ▸ Shift + 点击 <#D5DACC>批量合成并收入背包'
+
+  '1':
+    action: 'ingredient-1'
+  '2':
+    action: 'ingredient-2'
+  '3':
+    action: 'ingredient-3'
+  '4':
+    action: 'ingredient-4'
+  '5':
+    action: 'ingredient-5'
+  '6':
+    action: 'ingredient-6'
+  '7':
+    action: 'ingredient-7'
+  '8':
+    action: 'ingredient-8'
+  '9':
+    action: 'ingredient-9'
+workbench-layout-version: 1
+skin-id: 'starrecipe:crafting_upper_v3'
+skin-shape:
+  - '##123####'
+  - 'B#456##O#'
+  - '##789####'
+  - '#########'

@@ -1,0 +1,122 @@
+schema-version: 1
+images:
+  'starrecipe:suite_main':
+    height: 126
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/main.png'
+    char: ''
+  'starrecipe:suite_manage':
+    height: 126
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/manage.png'
+    char: ''
+  'starrecipe:suite_editor':
+    height: 126
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/editor.png'
+    char: ''
+  'starrecipe:suite_delete':
+    height: 72
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/delete.png'
+    char: ''
+  'starrecipe:suite_types':
+    height: 126
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/types.png'
+    char: ''
+  'starrecipe:suite_editor_furnace':
+    height: 126
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/editor_furnace.png'
+    char: ''
+  'starrecipe:suite_editor_blasting':
+    height: 126
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/editor_blasting.png'
+    char: ''
+  'starrecipe:suite_editor_smoking':
+    height: 126
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/editor_smoking.png'
+    char: ''
+  'starrecipe:suite_editor_campfire':
+    height: 126
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/editor_campfire.png'
+    char: ''
+  'starrecipe:suite_editor_stonecutting':
+    height: 126
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/editor_stonecutting.png'
+    char: ''
+  'starrecipe:suite_editor_smithing_transform':
+    height: 126
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/editor_smithing_transform.png'
+    char: ''
+  'starrecipe:suite_editor_smithing_trim':
+    height: 126
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/editor_smithing_trim.png'
+    char: ''
+  'starrecipe:suite_detail_v2':
+    height: 108
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/detail.png'
+    char: ''
+  'starrecipe:suite_detail_furnace_v2':
+    height: 108
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/detail_furnace.png'
+    char: ''
+  'starrecipe:suite_detail_blasting_v2':
+    height: 108
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/detail_blasting.png'
+    char: ''
+  'starrecipe:suite_detail_smoking_v2':
+    height: 108
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/detail_smoking.png'
+    char: ''
+  'starrecipe:suite_detail_campfire_v2':
+    height: 108
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/detail_campfire.png'
+    char: ''
+  'starrecipe:suite_detail_stonecutting_v2':
+    height: 108
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/detail_stonecutting.png'
+    char: ''
+  'starrecipe:suite_detail_smithing_transform_v2':
+    height: 108
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/detail_smithing_transform.png'
+    char: ''
+  'starrecipe:suite_detail_smithing_trim_v2':
+    height: 108
+    ascent: 13
+    font: 'starrecipe:suite_gui'
+    file: 'starrecipe:gui/suite/detail_smithing_trim.png'
+    char: ''

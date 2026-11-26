@@ -1,0 +1,46 @@
+schema-version: 1
+title: '<#83DDCD>配方详情 <#9CAEA2>· <type> <#9CAEA2>· <state>'
+shape:
+  - '#########'
+  - '####W####'
+  - '##a###O##'
+  - '#########'
+  - '####B##D#'
+items:
+  '#':
+    material: 'BLACK_STAINED_GLASS_PANE'
+    name: ''
+  'a':
+    action: 'ingredient-1'
+  'O':
+    action: 'result'
+    lore:
+      - '<#B8C5B7>产物数量 · <amount>'
+  'W':
+    action: 'station'
+    material: 'BLAST_FURNACE'
+    name: '<#D8BE8A>高炉'
+    lore:
+      - '<#B8C5B7>在对应设备放入所示材料进行制作'
+      - '<#B8C5B7>时间 · <ticks> 刻'
+      - '<#B8C5B7>经验 · <experience>'
+  'B':
+    action: 'back'
+    material: 'ARROW'
+    name: '<#D8BE8A>返回配方图鉴'
+  'D':
+    action: 'admin-delete'
+    material: 'RED_DYE'
+    name: '<#F08F88>删除配方'
+    lore:
+      - '<#A9BADA>点击查看删除确认'
+skin-id: 'starrecipe:suite_detail_blasting_v2'
+skin-title: '<shadow:#00000000><#FFFFFF><font:starrecipe:suite_space></font><font:starrecipe:suite_gui></font><font:starrecipe:suite_space></font></shadow><font:minecraft:default><title></font>'
+skin-shape:
+  - '#########'
+  - '####W####'
+  - '##a###O##'
+  - '#########'
+  - '####B##D#'
+pixel-layout-version: 1
+management-layout-version: 1

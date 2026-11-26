@@ -1,0 +1,92 @@
+[
+  {
+    "id": "type",
+    "title": "选择配方类型",
+    "size": [
+      176,
+      126
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "shaped",
+    "title": "新增配方 · 有序配方",
+    "size": [
+      176,
+      126
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "shapeless",
+    "title": "新增配方 · 无序配方",
+    "size": [
+      176,
+      126
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "furnace",
+    "title": "新增配方 · 熔炉",
+    "size": [
+      176,
+      126
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "blast",
+    "title": "新增配方 · 高炉",
+    "size": [
+      176,
+      126
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "smoker",
+    "title": "新增配方 · 烟熏炉",
+    "size": [
+      176,
+      126
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "campfire",
+    "title": "新增配方 · 营火",
+    "size": [
+      176,
+      126
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "stonecutting",
+    "title": "新增配方 · 切石机",
+    "size": [
+      176,
+      126
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "smithing",
+    "title": "新增配方 · 锻造升级",
+    "size": [
+      176,
+      126
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "trim",
+    "title": "新增配方 · 锻造纹饰",
+    "size": [
+      176,
+      126
+    ],
+    "inventory_unchanged": true
+  }
+]

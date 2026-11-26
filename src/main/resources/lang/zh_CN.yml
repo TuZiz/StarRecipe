@@ -1,0 +1,66 @@
+schema-version: 2
+# 玩家提示使用 MiniMessage RGB；变量由插件注入。
+queued: '<#66B2FF>[配方] <#FFCC88>操作已提交，结果记录在服务端控制台。'
+permission: '<#66B2FF>[配方] <#FF9999>你没有使用此功能的权限。'
+player-only: '<#66B2FF>[配方] <#FF9999>请在游戏中打开配方书。'
+loading: '<#66B2FF>[配方] <#FFCC88>配方数据正在加载，请稍候。'
+unavailable: '<#66B2FF>[配方] <#FF7777>配方功能暂时不可用，请联系管理员。'
+usage: '<#66B2FF>[配方] <#A9D6FF>用法：<#FFFFFF>/sr manage 或 /sr [lock|unlock|blueprint] 玩家名 配方ID'
+unknown-player: '<#66B2FF>[配方] <#FF9999>找不到该在线玩家。'
+unknown-recipe: '<#66B2FF>[配方] <#FF9999>找不到该配方。'
+locked: '<#FF8888>✖ 未解锁'
+unlocked: '<#88FFAA>✔ 已解锁'
+shaped: '<#88D4FF>▪ 有序配方'
+shapeless: '<#A9D6FF>▫ 无序配方'
+empty: '<#A9D6FF>当前分类没有配方'
+page: '<#A9D6FF>第 <#FFFFFF><page></#FFFFFF> / <#FFFFFF><pages></#FFFFFF> 页'
+craft-locked: '<#66B2FF>[配方] <#FF9999>你尚未解锁这个配方。'
+saved: '<#66B2FF>[配方] <#99FF99>已更新 <#FFFFFF><player></#FFFFFF> 的配方 <#FFFFFF><recipe></#FFFFFF>。'
+save-error: '<#66B2FF>[配方] <#FF7777>配方数据保存失败，请联系管理员。'
+blueprint-name: '<#FFD089>✦ 配方图纸 <#8899AA>· <#FFFFFF><recipe>'
+blueprint-lore: '<#A9D6FF>▸ 持在手中 <#FFFFFF>右键</#FFFFFF> 解锁该配方'
+blueprint-given: '<#66B2FF>[配方] <#99FF99>已为 <#FFFFFF><player></#FFFFFF> 发放图纸 <#FFFFFF><recipe></#FFFFFF>。'
+blueprint-learned: '<#66B2FF>[配方] <#99FF99>已成功解锁配方 <#FFFFFF><recipe></#FFFFFF>！'
+blueprint-known: '<#66B2FF>[配方] <#FFCC88>你已经解锁了该配方。'
+blueprint-spent: '<#66B2FF>[配方] <#FFCC88>该图纸已经使用。'
+inventory-full: '<#66B2FF>[配方] <#FF9999>目标玩家背包已满，请腾出一个空位后重试。'
+
+
+# 配方管理
+editor-busy: '<#66B2FF>[配方] <#FFD089>其他配方正在保存，请稍后重试。'
+editor-conflict: '<#66B2FF>[配方] <#FF8F85>该配方已经变更，请重新打开管理菜单。'
+editor-saved: '<#66B2FF>[配方] <#8EE7AC>已保存配方变更 · <recipe>'
+editor-invalid: '<#66B2FF>[配方] <#FF8F85>请至少放置一个材料样本和一个有效产物样本。'
+editor-saving: '<#66B2FF>[配方] <#FFD089>正在保存配方变更…'
+editor-vanilla: '<#66B2FF>[配方] <#FF8F85>当前配方使用原版材质，请选择没有自定义数据的物品。'
+
+
+# 物品识别
+craft-material: '<#66B2FF>[配方] <#FF8F85>材料不匹配。<#A9BADA>请按配方使用对应物品。'
+editor-sample-unsupported: '<#66B2FF>[配方] <#FF8F85>不支持该样本。<#A9BADA>请选择原版普通物品或 CraftEngine 物品。'
+
+
+# 工作台
+workbench-cursor: '<#66B2FF>[工作台] <#FFD089>鼠标上放不下产物。<#BFC8C2>请先放下手中的物品。'
+workbench-full: '<#66B2FF>[工作台] <#FFD089>背包空间不足。<#BFC8C2>请腾出空间后再合成，材料未扣除。'
+workbench-error: '<#66B2FF>[工作台] <#FF8F85>本次合成已中止。<#BFC8C2>请检查背包和脚下物品，并联系管理员。'
+
+
+# 自动填入材料
+autofill-locked: '<#66B2FF>[工作台] <#FFD089>配方尚未解锁。<#BFC8C2>请先解锁后再填入材料。'
+autofill-missing: '<#66B2FF>[工作台] <#FFD089>背包材料不足一份。<#BFC8C2>请备齐材料后再试，物品未移动。'
+autofill-cursor: '<#66B2FF>[工作台] <#FFD089>鼠标上还有物品。<#BFC8C2>请先放回背包，再填入配方。'
+
+
+# 设备配方
+editor-duplicate-device: '<#DD8F79>✖ <#D8DCC0>已有相同材料的设备配方。<#9CAEA2>请先删除原配方，避免设备选中错误的产物。'
+editor-device-invalid: '<#DD8F79>✖ <#D8DCC0>配方样本尚未设置完整。<#9CAEA2>请补齐材料与产物；锻造产物限 1 个，纹饰基底必须为盔甲。'
+furnace: '<#D8BE8A>熔炉'
+blasting: '<#D8BE8A>高炉'
+smoking: '<#D8BE8A>烟熏炉'
+campfire: '<#D8BE8A>营火'
+stonecutting: '<#D8BE8A>切石机'
+smithing_transform: '<#D8BE8A>锻造升级'
+smithing_trim: '<#D8BE8A>锻造纹饰'
+device-required: '<#D8BE8A>▪ <#D8DCC0>此配方需要对应设备。<#9CAEA2>请按详情中的设备与材料制作。'
+device-denied: '<#DD8F79>✖ <#D8DCC0>暂时无法制作。<#9CAEA2>请确认配方已解锁、材料正确且拥有使用权限。'

@@ -1,0 +1,82 @@
+# 木质像素背景仅覆盖容器上半区，玩家背包保持原版。
+schema-version: 1
+title: '<#D8DCC0>新增配方 · <type>'
+shape:
+  - '#########'
+  - '#123#####'
+  - '#456#O###'
+  - '#789#####'
+  - '####H####'
+  - '####S###B'
+items:
+  '#':
+    material: 'BLACK_STAINED_GLASS_PANE'
+    name: ''
+  '1':
+    action: 'ingredient-1'
+    lore:
+      - '<#B8C5B7>选择背包样本后点击设置材料'
+      - '<#9CAEA2>每格消耗一个；右键清空样本'
+  '2':
+    action: 'ingredient-2'
+    lore:
+      - '<#B8C5B7>选择背包样本后点击设置材料'
+      - '<#9CAEA2>每格消耗一个；右键清空样本'
+  '3':
+    action: 'ingredient-3'
+    lore:
+      - '<#B8C5B7>选择背包样本后点击设置材料'
+      - '<#9CAEA2>每格消耗一个；右键清空样本'
+  '4':
+    action: 'ingredient-4'
+    lore:
+      - '<#B8C5B7>选择背包样本后点击设置材料'
+      - '<#9CAEA2>每格消耗一个；右键清空样本'
+  '5':
+    action: 'ingredient-5'
+    lore:
+      - '<#B8C5B7>选择背包样本后点击设置材料'
+      - '<#9CAEA2>每格消耗一个；右键清空样本'
+  '6':
+    action: 'ingredient-6'
+    lore:
+      - '<#B8C5B7>选择背包样本后点击设置材料'
+      - '<#9CAEA2>每格消耗一个；右键清空样本'
+  '7':
+    action: 'ingredient-7'
+    lore:
+      - '<#B8C5B7>选择背包样本后点击设置材料'
+      - '<#9CAEA2>每格消耗一个；右键清空样本'
+  '8':
+    action: 'ingredient-8'
+    lore:
+      - '<#B8C5B7>选择背包样本后点击设置材料'
+      - '<#9CAEA2>每格消耗一个；右键清空样本'
+  '9':
+    action: 'ingredient-9'
+    lore:
+      - '<#B8C5B7>选择背包样本后点击设置材料'
+      - '<#9CAEA2>每格消耗一个；右键清空样本'
+  'O':
+    action: 'result'
+    lore:
+      - '<#B8C5B7>选择背包样本后点击设置产物'
+      - '<#9CAEA2>右键清空；数量取样本堆叠数量'
+  'H':
+    action: 'help'
+    material: 'BOOK'
+    name: '<#D8BE8A>样本设置'
+    lore:
+      - '<#B8C5B7>点击背包选择样本，再点击材料或产物位'
+      - '<#9CAEA2>原物品不会被消耗；右键清空样本'
+  'S':
+    action: 'save'
+    material: 'LIME_DYE'
+    name: '<#9AD1B8>保存配方'
+    lore:
+      - '<#B8C5B7>保存后默认锁定，使用原有解锁指令或图纸解锁'
+  'B':
+    action: 'back'
+    material: 'ARROW'
+    name: '<#D8BE8A>返回配方管理'
+typed-layout-version: 1

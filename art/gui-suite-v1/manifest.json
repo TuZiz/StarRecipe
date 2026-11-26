@@ -1,0 +1,922 @@
+[
+  {
+    "id": "workbench",
+    "title": "工作台",
+    "texture_size": [
+      176,
+      72
+    ],
+    "mode": "RGBA",
+    "slots": [
+      {
+        "symbol": "1",
+        "slot": 2,
+        "xy": [
+          44,
+          18
+        ]
+      },
+      {
+        "symbol": "2",
+        "slot": 3,
+        "xy": [
+          62,
+          18
+        ]
+      },
+      {
+        "symbol": "3",
+        "slot": 4,
+        "xy": [
+          80,
+          18
+        ]
+      },
+      {
+        "symbol": "B",
+        "slot": 9,
+        "xy": [
+          8,
+          36
+        ]
+      },
+      {
+        "symbol": "4",
+        "slot": 11,
+        "xy": [
+          44,
+          36
+        ]
+      },
+      {
+        "symbol": "5",
+        "slot": 12,
+        "xy": [
+          62,
+          36
+        ]
+      },
+      {
+        "symbol": "6",
+        "slot": 13,
+        "xy": [
+          80,
+          36
+        ]
+      },
+      {
+        "symbol": "O",
+        "slot": 16,
+        "xy": [
+          134,
+          36
+        ]
+      },
+      {
+        "symbol": "7",
+        "slot": 20,
+        "xy": [
+          44,
+          54
+        ]
+      },
+      {
+        "symbol": "8",
+        "slot": 21,
+        "xy": [
+          62,
+          54
+        ]
+      },
+      {
+        "symbol": "9",
+        "slot": 22,
+        "xy": [
+          80,
+          54
+        ]
+      }
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "main",
+    "title": "配方图鉴",
+    "texture_size": [
+      176,
+      126
+    ],
+    "mode": "RGBA",
+    "slots": [
+      {
+        "symbol": "r",
+        "slot": 10,
+        "xy": [
+          26,
+          36
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 11,
+        "xy": [
+          44,
+          36
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 12,
+        "xy": [
+          62,
+          36
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 13,
+        "xy": [
+          80,
+          36
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 14,
+        "xy": [
+          98,
+          36
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 15,
+        "xy": [
+          116,
+          36
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 16,
+        "xy": [
+          134,
+          36
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 19,
+        "xy": [
+          26,
+          54
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 20,
+        "xy": [
+          44,
+          54
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 21,
+        "xy": [
+          62,
+          54
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 22,
+        "xy": [
+          80,
+          54
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 23,
+        "xy": [
+          98,
+          54
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 24,
+        "xy": [
+          116,
+          54
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 25,
+        "xy": [
+          134,
+          54
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 28,
+        "xy": [
+          26,
+          72
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 29,
+        "xy": [
+          44,
+          72
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 30,
+        "xy": [
+          62,
+          72
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 31,
+        "xy": [
+          80,
+          72
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 32,
+        "xy": [
+          98,
+          72
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 33,
+        "xy": [
+          116,
+          72
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 34,
+        "xy": [
+          134,
+          72
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 37,
+        "xy": [
+          26,
+          90
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 38,
+        "xy": [
+          44,
+          90
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 39,
+        "xy": [
+          62,
+          90
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 40,
+        "xy": [
+          80,
+          90
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 41,
+        "xy": [
+          98,
+          90
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 42,
+        "xy": [
+          116,
+          90
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 43,
+        "xy": [
+          134,
+          90
+        ]
+      },
+      {
+        "symbol": "<",
+        "slot": 45,
+        "xy": [
+          8,
+          108
+        ]
+      },
+      {
+        "symbol": "X",
+        "slot": 49,
+        "xy": [
+          80,
+          108
+        ]
+      },
+      {
+        "symbol": ">",
+        "slot": 53,
+        "xy": [
+          152,
+          108
+        ]
+      }
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "detail",
+    "title": "配方详情",
+    "texture_size": [
+      176,
+      108
+    ],
+    "mode": "RGBA",
+    "slots": [
+      {
+        "symbol": "a",
+        "slot": 10,
+        "xy": [
+          26,
+          36
+        ]
+      },
+      {
+        "symbol": "b",
+        "slot": 11,
+        "xy": [
+          44,
+          36
+        ]
+      },
+      {
+        "symbol": "c",
+        "slot": 12,
+        "xy": [
+          62,
+          36
+        ]
+      },
+      {
+        "symbol": "o",
+        "slot": 14,
+        "xy": [
+          98,
+          36
+        ]
+      },
+      {
+        "symbol": "d",
+        "slot": 19,
+        "xy": [
+          26,
+          54
+        ]
+      },
+      {
+        "symbol": "e",
+        "slot": 20,
+        "xy": [
+          44,
+          54
+        ]
+      },
+      {
+        "symbol": "f",
+        "slot": 21,
+        "xy": [
+          62,
+          54
+        ]
+      },
+      {
+        "symbol": "F",
+        "slot": 23,
+        "xy": [
+          98,
+          54
+        ]
+      },
+      {
+        "symbol": "g",
+        "slot": 28,
+        "xy": [
+          26,
+          72
+        ]
+      },
+      {
+        "symbol": "h",
+        "slot": 29,
+        "xy": [
+          44,
+          72
+        ]
+      },
+      {
+        "symbol": "i",
+        "slot": 30,
+        "xy": [
+          62,
+          72
+        ]
+      },
+      {
+        "symbol": "s",
+        "slot": 32,
+        "xy": [
+          98,
+          72
+        ]
+      },
+      {
+        "symbol": "B",
+        "slot": 40,
+        "xy": [
+          80,
+          90
+        ]
+      }
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "manage",
+    "title": "配方管理",
+    "texture_size": [
+      176,
+      126
+    ],
+    "mode": "RGBA",
+    "slots": [
+      {
+        "symbol": "r",
+        "slot": 10,
+        "xy": [
+          26,
+          36
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 11,
+        "xy": [
+          44,
+          36
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 12,
+        "xy": [
+          62,
+          36
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 13,
+        "xy": [
+          80,
+          36
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 14,
+        "xy": [
+          98,
+          36
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 15,
+        "xy": [
+          116,
+          36
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 16,
+        "xy": [
+          134,
+          36
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 19,
+        "xy": [
+          26,
+          54
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 20,
+        "xy": [
+          44,
+          54
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 21,
+        "xy": [
+          62,
+          54
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 22,
+        "xy": [
+          80,
+          54
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 23,
+        "xy": [
+          98,
+          54
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 24,
+        "xy": [
+          116,
+          54
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 25,
+        "xy": [
+          134,
+          54
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 28,
+        "xy": [
+          26,
+          72
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 29,
+        "xy": [
+          44,
+          72
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 30,
+        "xy": [
+          62,
+          72
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 31,
+        "xy": [
+          80,
+          72
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 32,
+        "xy": [
+          98,
+          72
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 33,
+        "xy": [
+          116,
+          72
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 34,
+        "xy": [
+          134,
+          72
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 37,
+        "xy": [
+          26,
+          90
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 38,
+        "xy": [
+          44,
+          90
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 39,
+        "xy": [
+          62,
+          90
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 40,
+        "xy": [
+          80,
+          90
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 41,
+        "xy": [
+          98,
+          90
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 42,
+        "xy": [
+          116,
+          90
+        ]
+      },
+      {
+        "symbol": "r",
+        "slot": 43,
+        "xy": [
+          134,
+          90
+        ]
+      },
+      {
+        "symbol": "<",
+        "slot": 47,
+        "xy": [
+          44,
+          108
+        ]
+      },
+      {
+        "symbol": "A",
+        "slot": 48,
+        "xy": [
+          62,
+          108
+        ]
+      },
+      {
+        "symbol": "N",
+        "slot": 49,
+        "xy": [
+          80,
+          108
+        ]
+      },
+      {
+        "symbol": ">",
+        "slot": 50,
+        "xy": [
+          98,
+          108
+        ]
+      }
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "editor",
+    "title": "新增配方",
+    "texture_size": [
+      176,
+      126
+    ],
+    "mode": "RGBA",
+    "slots": [
+      {
+        "symbol": "1",
+        "slot": 10,
+        "xy": [
+          26,
+          36
+        ]
+      },
+      {
+        "symbol": "2",
+        "slot": 11,
+        "xy": [
+          44,
+          36
+        ]
+      },
+      {
+        "symbol": "3",
+        "slot": 12,
+        "xy": [
+          62,
+          36
+        ]
+      },
+      {
+        "symbol": "4",
+        "slot": 19,
+        "xy": [
+          26,
+          54
+        ]
+      },
+      {
+        "symbol": "5",
+        "slot": 20,
+        "xy": [
+          44,
+          54
+        ]
+      },
+      {
+        "symbol": "6",
+        "slot": 21,
+        "xy": [
+          62,
+          54
+        ]
+      },
+      {
+        "symbol": "O",
+        "slot": 23,
+        "xy": [
+          98,
+          54
+        ]
+      },
+      {
+        "symbol": "7",
+        "slot": 28,
+        "xy": [
+          26,
+          72
+        ]
+      },
+      {
+        "symbol": "8",
+        "slot": 29,
+        "xy": [
+          44,
+          72
+        ]
+      },
+      {
+        "symbol": "9",
+        "slot": 30,
+        "xy": [
+          62,
+          72
+        ]
+      },
+      {
+        "symbol": "H",
+        "slot": 40,
+        "xy": [
+          80,
+          90
+        ]
+      },
+      {
+        "symbol": "T",
+        "slot": 45,
+        "xy": [
+          8,
+          108
+        ]
+      },
+      {
+        "symbol": "C",
+        "slot": 46,
+        "xy": [
+          26,
+          108
+        ]
+      },
+      {
+        "symbol": "U",
+        "slot": 47,
+        "xy": [
+          44,
+          108
+        ]
+      },
+      {
+        "symbol": "S",
+        "slot": 49,
+        "xy": [
+          80,
+          108
+        ]
+      },
+      {
+        "symbol": "B",
+        "slot": 53,
+        "xy": [
+          152,
+          108
+        ]
+      }
+    ],
+    "inventory_unchanged": true
+  },
+  {
+    "id": "delete",
+    "title": "确认删除配方",
+    "texture_size": [
+      176,
+      72
+    ],
+    "mode": "RGBA",
+    "slots": [
+      {
+        "symbol": "Y",
+        "slot": 11,
+        "xy": [
+          44,
+          36
+        ]
+      },
+      {
+        "symbol": "O",
+        "slot": 13,
+        "xy": [
+          80,
+          36
+        ]
+      },
+      {
+        "symbol": "B",
+        "slot": 15,
+        "xy": [
+          116,
+          36
+        ]
+      }
+    ],
+    "inventory_unchanged": true
+  }
+]

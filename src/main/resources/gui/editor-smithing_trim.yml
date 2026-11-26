@@ -1,0 +1,53 @@
+schema-version: 1
+title: '<#D8DCC0>新增配方 · 锻造纹饰'
+shape:
+  - '#########'
+  - '#########'
+  - '#123##O##'
+  - '#########'
+  - '####P####'
+  - '####S###B'
+items:
+  '#':
+    material: 'BLACK_STAINED_GLASS_PANE'
+    name: ''
+  'S':
+    action: 'save'
+    material: 'LIME_DYE'
+    name: '<#9AD1B8>保存配方'
+    lore:
+      - '<#B8C5B7>保存后默认锁定，使用原有解锁指令或图纸解锁'
+  'B':
+    action: 'back'
+    material: 'ARROW'
+    name: '<#D8BE8A>返回配方管理'
+  'O':
+    action: 'result'
+    lore:
+      - '<#B8C5B7>此处展示基底样本'
+      - '<#9CAEA2>实际结果由装备、纹饰图案和材料决定'
+  'P':
+    action: 'pattern'
+    material: 'SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE'
+    name: '<#D8BE8A>纹饰图案'
+    lore:
+      - '<#B8C5B7><pattern>'
+      - '<#9AD1B8>左键下一种；右键上一种'
+  '1':
+    action: 'ingredient-1'
+    lore:
+      - '<#D8BE8A>模板'
+      - '<#B8C5B7>选择背包样本后点击设置'
+      - '<#9CAEA2>右键清空样本'
+  '2':
+    action: 'ingredient-2'
+    lore:
+      - '<#D8BE8A>基底装备'
+      - '<#B8C5B7>选择背包样本后点击设置'
+      - '<#9CAEA2>右键清空样本'
+  '3':
+    action: 'ingredient-3'
+    lore:
+      - '<#D8BE8A>添加物'
+      - '<#B8C5B7>选择背包样本后点击设置'
+      - '<#9CAEA2>右键清空样本'

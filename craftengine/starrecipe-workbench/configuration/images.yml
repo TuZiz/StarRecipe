@@ -1,0 +1,16 @@
+schema-version: 1
+# 与默认胸箱坐标一致：列表6行、详情5行，包含玩家背包。
+# 原点从标题(8,6)前移8px；字体ascent13。
+images:
+  starrecipe:workbench_list:
+    height: 222
+    ascent: 13
+    font: 'starrecipe:gui'
+    file: 'starrecipe:gui/list-v1.png'
+    char: ''
+  starrecipe:workbench_detail:
+    height: 204
+    ascent: 13
+    font: 'starrecipe:gui'
+    file: 'starrecipe:gui/detail-v1.png'
+    char: ''

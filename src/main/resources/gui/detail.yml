@@ -1,0 +1,65 @@
+schema-version: 2
+interaction-version: 1
+title: '<#83DDCD>配方详情 <#9CAEA2>· <type> <#9CAEA2>· <state>'
+shape:
+  - '#########'
+  - '#abc#o###'
+  - '#def#FFF#'
+  - '#ghi#FFF#'
+  - '####B##D#'
+items:
+  '#':
+    material: 'BLACK_STAINED_GLASS_PANE'
+    name: ''
+  'a':
+    action: 'ingredient-1'
+  'b':
+    action: 'ingredient-2'
+  'c':
+    action: 'ingredient-3'
+  'd':
+    action: 'ingredient-4'
+  'e':
+    action: 'ingredient-5'
+  'f':
+    action: 'ingredient-6'
+  'g':
+    action: 'ingredient-7'
+  'h':
+    action: 'ingredient-8'
+  'i':
+    action: 'ingredient-9'
+  'o':
+    action: 'result'
+    lore:
+      - '<#A9BADA>产物数量 · <amount>'
+  'F':
+    action: 'fill'
+    material: 'CRAFTING_TABLE'
+    name: '<#83DDCD>填入合成'
+    lore:
+      - '<#A9BADA>配方状态 · <state>'
+      - '<#D5DACC>打开工作台并填入一份材料'
+      - ''
+      - '<#88D4FF>点击 <#D5DACC>填入材料（需已解锁）'
+  'B':
+    action: 'back'
+    material: 'ARROW'
+    name: '<#A9BADA>返回配方书'
+  'D':
+    action: 'admin-delete'
+    material: 'RED_DYE'
+    name: '<#F08F88>删除配方'
+    lore:
+      - '<#A9BADA>点击查看删除确认'
+skin-id: 'starrecipe:suite_detail_v2'
+skin-title: '<shadow:#00000000><#FFFFFF><font:starrecipe:suite_space></font><font:starrecipe:suite_gui></font><font:starrecipe:suite_space></font></shadow><font:minecraft:default><title></font>'
+skin-shape:
+  - '#########'
+  - '#abc#o###'
+  - '#def#FFF#'
+  - '#ghi#FFF#'
+  - '####B##D#'
+pixel-layout-version: 1
+fill-item-model: 'starrecipe:gui_hitbox'
+management-layout-version: 1

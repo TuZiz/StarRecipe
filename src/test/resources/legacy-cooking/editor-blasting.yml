@@ -1,0 +1,46 @@
+schema-version: 1
+title: '<#D8DCC0>新增配方 · 高炉'
+shape:
+  - '#########'
+  - '#########'
+  - '##1###O##'
+  - '#########'
+  - '##T###E##'
+  - '####S###B'
+items:
+  '#':
+    material: 'BLACK_STAINED_GLASS_PANE'
+    name: ''
+  'S':
+    action: 'save'
+    material: 'LIME_DYE'
+    name: '<#9AD1B8>保存配方'
+    lore:
+      - '<#B8C5B7>保存后默认锁定，使用原有解锁指令或图纸解锁'
+  'B':
+    action: 'back'
+    material: 'ARROW'
+    name: '<#D8BE8A>返回配方管理'
+  'O':
+    action: 'result'
+    lore:
+      - '<#B8C5B7>选择背包样本后点击设置产物'
+      - '<#9CAEA2>右键清空；数量取样本堆叠数量'
+  'T':
+    action: 'time'
+    material: 'CLOCK'
+    name: '<#D8BE8A>烹饪时间 · <ticks> 刻'
+    lore:
+      - '<#B8C5B7>20 刻 = 1 秒'
+      - '<#9AD1B8>左键 +20 刻；右键 -20 刻'
+  'E':
+    action: 'experience'
+    material: 'EXPERIENCE_BOTTLE'
+    name: '<#D8BE8A>烧炼经验 · <experience>'
+    lore:
+      - '<#9AD1B8>左键 +0.1；右键 -0.1'
+  '1':
+    action: 'ingredient-1'
+    lore:
+      - '<#B8C5B7>选择背包样本后点击设置材料'
+      - '<#9CAEA2>每格消耗一个；右键清空样本'

@@ -1,0 +1,184 @@
+{
+  "date": "2026-11-17",
+  "scope": "Complete default-configuration first install audit for AsterStats/StarForge/StarRecipe",
+  "changes": {
+    "AsterStats": "No runtime code change; complete real-resource and custom-byte preservation test added",
+    "StarForge": "Fix missing default main files in pre-created empty data folder; preserve existing files, GUI and external CE ownership",
+    "StarRecipe": "Existing default installation complete; no runtime code change, documentation corrected"
+  },
+  "local_backup": "C:\\Users\\32633\\Desktop\\leaf\\.codex-backups\\default-resources-20261117-140622",
+  "artifacts": [
+    {
+      "plugin": "AsterStats",
+      "version": "1.0.0",
+      "source": "D:\\codex\\AsterStats\\target\\asterstats-1.0.0.jar",
+      "size": 2322400,
+      "sha256": "487f451ccd254767655b83f7db81fbaaae13d0699a0f28f203d3e69997f62dd9",
+      "local_target": "C:\\Users\\32633\\Desktop\\leaf\\plugins\\update\\asterstats-1.0.0.jar",
+      "before_sha256": null,
+      "cloud": {
+        "status": "staged_update",
+        "plugin": "AsterStats",
+        "version": "1.0.0",
+        "sha256": "487f451ccd254767655b83f7db81fbaaae13d0699a0f28f203d3e69997f62dd9",
+        "target": "D:\\Purpur-server\\plugins\\update\\asterstats-1.0.0.jar",
+        "installed_jar": "D:\\Purpur-server\\plugins\\asterstats-1.0.0.jar",
+        "restart_required": true,
+        "runtime_verified": false,
+        "backup": "D:\\Purpur-deploy-backups\\37161f39db8449e499b1bff7b218a186"
+      },
+      "neuron": {
+        "task_id": "task_82c5f6ca9ce7473f8254",
+        "validation_id": "check_cf9360113fb54b70a0dc",
+        "scope_outcome": "verified for default configuration installation and preservation only"
+      }
+    },
+    {
+      "plugin": "StarForge",
+      "version": "1.0.0",
+      "source": "D:\\codex\\StarForge\\target\\StarForge-1.0.0.jar",
+      "size": 255096,
+      "sha256": "baf80cea0dc0f31d8f206a75e7350f341f3be136266a9a07d26b60a6651655e8",
+      "local_target": "C:\\Users\\32633\\Desktop\\leaf\\plugins\\update\\StarForge-1.0.0.jar",
+      "before_sha256": null,
+      "cloud": {
+        "status": "staged_update",
+        "plugin": "StarForge",
+        "version": "1.0.0",
+        "sha256": "baf80cea0dc0f31d8f206a75e7350f341f3be136266a9a07d26b60a6651655e8",
+        "target": "D:\\Purpur-server\\plugins\\update\\StarForge-1.0.0.jar",
+        "installed_jar": "D:\\Purpur-server\\plugins\\StarForge-1.0.0.jar",
+        "restart_required": true,
+        "runtime_verified": false,
+        "backup": "D:\\Purpur-deploy-backups\\ea59ac5a0ad4406484e3beb319c07553"
+      },
+      "neuron": {
+        "task_id": "task_dc6ca4b771f74add95c8",
+        "validation_id": "check_add10312571744b8bd93",
+        "scope_outcome": "verified for default configuration installation and preservation only"
+      }
+    },
+    {
+      "plugin": "StarRecipe",
+      "version": "1.6.5",
+      "source": "D:\\codex\\StarRecipe\\target\\StarRecipe-1.6.5.jar",
+      "size": 12196618,
+      "sha256": "9ebcdbb9e0cbda5ff14aa593075f2fd70f869ce2d1e36bb8befe5f0e93846213",
+      "local_target": "C:\\Users\\32633\\Desktop\\leaf\\plugins\\update\\StarRecipe-1.3.2.jar",
+      "before_sha256": null,
+      "cloud": {
+        "status": "already_current",
+        "plugin": "StarRecipe",
+        "version": "1.6.5",
+        "sha256": "9ebcdbb9e0cbda5ff14aa593075f2fd70f869ce2d1e36bb8befe5f0e93846213",
+        "target": "D:\\Purpur-server\\plugins\\update\\StarRecipe.jar",
+        "installed_jar": "D:\\Purpur-server\\plugins\\StarRecipe.jar",
+        "restart_required": false,
+        "runtime_verified": false,
+        "backup": null
+      },
+      "neuron": {
+        "task_id": "task_42fe5bbf3e1d4a4383d3",
+        "validation_id": "check_0e22dc635c3544cebf11",
+        "scope_outcome": "verified for default configuration installation and preservation only"
+      }
+    }
+  ],
+  "verification": {
+    "tests": {
+      "AsterStats": 49,
+      "StarForge": 114,
+      "StarRecipe": 44
+    },
+    "total_tests": 207,
+    "failures": 0,
+    "package": "all passed",
+    "jar_checks": "ZIP CRC, main classes, source configuration bytes, Folia manifests and dependency/probe exclusion passed",
+    "resource_audit": {
+      "status": "passed",
+      "manifests": {
+        "AsterStats": [
+          "attributes/攻击力.yml",
+          "attributes/暴击伤害.yml",
+          "attributes/暴击率.yml",
+          "attributes/最大生命值.yml",
+          "attributes/法术攻击.yml",
+          "attributes/法术防御.yml",
+          "attributes/移动速度.yml",
+          "attributes/防御力.yml",
+          "combat.yml",
+          "config.yml",
+          "effects.yml",
+          "equipment-lore.yml",
+          "equipment.yml",
+          "gui/stats.yml",
+          "hud.yml",
+          "lang/zh_cn.yml",
+          "qualities.yml"
+        ],
+        "StarForge": [
+          "config.yml",
+          "gui/admin.yml",
+          "gui/crafting-detail.yml",
+          "gui/crafting-orders.yml",
+          "gui/crafting-types.yml",
+          "gui/crafting.yml",
+          "gui/main.yml",
+          "lang/zh_cn.yml",
+          "levels.yml",
+          "recipes.yml",
+          "weapons.yml",
+          "workstations.yml"
+        ],
+        "StarRecipe": [
+          "config.yml",
+          "gui/delete.yml",
+          "gui/detail-cooking.yml",
+          "gui/detail-smithing_transform.yml",
+          "gui/detail-smithing_trim.yml",
+          "gui/detail-stonecutting.yml",
+          "gui/detail.yml",
+          "gui/editor-cooking.yml",
+          "gui/editor-smithing_transform.yml",
+          "gui/editor-smithing_trim.yml",
+          "gui/editor-stonecutting.yml",
+          "gui/editor.yml",
+          "gui/main.yml",
+          "gui/types.yml",
+          "gui/workbench.yml",
+          "lang/zh_CN.yml",
+          "recipes/default.yml",
+          "vanilla-recipes.yml",
+          "workbench-skin.yml"
+        ]
+      },
+      "counts": {
+        "AsterStats": 17,
+        "StarForge": 12,
+        "StarRecipe": 19
+      },
+      "repeated_start_custom_bytes": "passed",
+      "platform": "Purpur26.3-2655",
+      "java": "25",
+      "scope": "default file installation and preservation only; no CE/HUD/client verification"
+    },
+    "logs": [
+      "D:/codex/AsterStats/target/default-resources-build.log",
+      "D:/codex/StarForge/target/default-resources-build.log",
+      "D:/codex/StarRecipe/target/default-resources-build.log",
+      "D:/codex/AsterStats/target/default-resources-smoke/fresh.log",
+      "D:/codex/AsterStats/target/default-resources-smoke/repeat-custom.log"
+    ]
+  },
+  "server_configuration_modified": false,
+  "player_data_modified": false,
+  "restarted": false,
+  "runtime_verified": false,
+  "resource_pack_update_required": false,
+  "limitations": [
+    "Folia runtime and actual client not tested",
+    "StarRecipe default recipes depend on CraftEngine; isolated environment has no CE, resulting in failure at later recipe registration. All19 defaults installed and preserved; not a full CE crafting validation.",
+    "StarForge material rules remain external in CraftEngine resources; not recreated by StarForge JAR",
+    "Existing invalid or deleted administrator configs follow each plugin current rules; first installation does not mean replacing customized files"
+  ]
+}

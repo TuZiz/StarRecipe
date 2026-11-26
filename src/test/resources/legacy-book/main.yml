@@ -1,0 +1,53 @@
+schema-version: 2
+layout-version: 1
+interaction-version: 1
+title: '<gradient:#55C5B4:#83DDCD><bold>📖 配方图鉴</bold></gradient>'
+shape:
+  - '#########'
+  - '#rrrrrrr#'
+  - '#rrrrrrr#'
+  - '#rrrrrrr#'
+  - '#rrrrrrr#'
+  - '<##AX###>'
+items:
+  '#':
+    material: 'BLACK_STAINED_GLASS_PANE'
+    name: ''
+  'r':
+    action: 'recipe'
+    lore:
+      - ''
+      - '<#8899AA>▪ 状态：<state>'
+      - ''
+      - '<#83DDCD>点击 <#D5DACC>查看配方详情'
+  '<':
+    action: 'previous'
+    material: 'ARROW'
+    name: '<#88D4FF>◀ 上一页'
+  '>':
+    action: 'next'
+    material: 'ARROW'
+    name: '<#88D4FF>下一页 ▶'
+  'X':
+    action: 'close'
+    material: 'BARRIER'
+    name: '<#FF9999>关闭菜单'
+  'A':
+    action: 'admin-add'
+    material: 'LIME_DYE'
+    name: '<#83DDCD>新增配方'
+    lore:
+      - '<#A9BADA>选择类型后编辑新配方'
+all-categories: '<#83DDCD>✦ 全部配方'
+empty-material: 'PAPER'
+skin-id: 'starrecipe:suite_main'
+skin-title: '<shadow:#00000000><#FFFFFF><font:starrecipe:suite_space></font><font:starrecipe:suite_gui></font><font:starrecipe:suite_space></font></shadow><font:minecraft:default><title></font>'
+skin-shape:
+  - '#########'
+  - '#rrrrrrr#'
+  - '#rrrrrrr#'
+  - '#rrrrrrr#'
+  - '#rrrrrrr#'
+  - '<##AX###>'
+pixel-layout-version: 1
+management-layout-version: 1
